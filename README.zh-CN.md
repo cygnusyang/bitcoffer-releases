@@ -4,7 +4,7 @@
 
 这是 Bitcoffer 的**发布产物仓**，提供签名并公证过的安装包、校验文件和 OTA 更新清单。
 
-[最新版本](https://github.com/cygnusyang/bitcoffer-releases/releases/latest) · [官方网站](https://cygnusyang.github.io/bitcoffer-releases/)
+[最新版本](https://github.com/cygnusyang/bitcoffer-releases/releases/latest) · [官方网站](https://bitcoffer.cygnusyang.top/zh?utm_source=github-release)
 
 ## 为什么单独设一个仓
 

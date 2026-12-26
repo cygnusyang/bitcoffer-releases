@@ -4,7 +4,7 @@
 
 This is the **release artifact repository** for Bitcoffer. It contains signed and notarized installers, checksums, and the OTA update manifest.
 
-[Latest release](https://github.com/cygnusyang/bitcoffer-releases/releases/latest) · [Website](https://cygnusyang.github.io/bitcoffer-releases/en.html)
+[Latest release](https://github.com/cygnusyang/bitcoffer-releases/releases/latest) · [Website](https://bitcoffer.cygnusyang.top/?utm_source=github-release)
 
 ## Why a separate repository?
 
